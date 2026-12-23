@@ -15,4 +15,4 @@ The public three-dashboard report was opened, rendered, and its six native navig
 
 ## Limits
 
-The optional Snowflake deployment is unexecuted. Remote CI is not asserted to pass until a successful run is visible. The model is exploratory: performance on a sparse-response holdout is modest, calibration is not adequately validated, and the synthetic treatment does not establish causal lift.
+The optional Snowflake deployment is unexecuted. The first GitHub-hosted reproducibility run completed successfully: [workflow run 1](https://github.com/saylibhangale/customer-retention-intelligence/actions/runs/51215239522). Its pytest log reports 12 passed in 1.69s. The run included the dbt build and data ingestion steps. The runner noted a non-blocking Node.js 20 action-version deprecation warning. The model is exploratory: performance on a sparse-response holdout is modest, calibration is not adequately validated, and the synthetic treatment does not establish causal lift.
