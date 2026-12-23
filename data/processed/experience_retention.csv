@@ -1,0 +1,9 @@
+late_group,rating_group,customers,repeat_customers,repeat_rate
+Late,Negative,3581,55,0.015359
+Late,Neutral,603,16,0.026534
+Late,No rating,130,4,0.030769
+Late,Positive,1382,26,0.018813
+On time,Negative,6613,143,0.021624
+On time,Neutral,5869,106,0.018061
+On time,No rating,404,6,0.014851
+On time,Positive,57119,1163,0.020361
