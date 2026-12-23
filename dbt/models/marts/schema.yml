@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: fct_orders
+    description: Delivered order grain, through August 2018; item value excludes freight.
+    columns:
+      - name: order_id
+        data_tests: [not_null, unique]
+      - name: customer_unique_id
+        data_tests: [not_null]
+      - name: item_sales
+        data_tests: [not_null]
+      - name: late
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+                quote: false
+  - name: dim_customer
+    columns:
+      - name: customer_unique_id
+        data_tests: [unique, not_null]
+  - name: mart_monthly_retention
+    columns:
+      - name: cohort_month
+        data_tests: [not_null]
