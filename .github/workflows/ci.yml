@@ -1,0 +1,19 @@
+name: Reproducibility
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python src/download_data.py
+      - run: python src/run.py
+      - run: python src/load_duckdb.py
+      - run: dbt build --project-dir dbt --profiles-dir dbt/profiles
+        env:
+          RETENTION_DB: "${{ github.workspace }}/data/retention.duckdb"
+      - run: python src/build_tableau.py
+      - run: pytest -q
