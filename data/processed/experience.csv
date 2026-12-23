@@ -1,0 +1,22 @@
+topic,rating_sentiment,reviews,avg_rating
+Delivery,Negative,4999,1.197239
+Delivery,Neutral,1470,3.000000
+Delivery,Positive,12102,4.791109
+No text,Negative,3038,1.309085
+No text,Neutral,4486,3.000000
+No text,Positive,49428,4.736951
+Other text,Negative,2508,1.241228
+Other text,Neutral,1432,3.000000
+Other text,Positive,12152,4.771643
+Price / value,Negative,89,1.348315
+Price / value,Neutral,70,3.000000
+Price / value,Positive,276,4.586957
+Product quality,Negative,713,1.252454
+Product quality,Neutral,245,3.000000
+Product quality,Positive,1080,4.739815
+Service,Negative,232,1.120690
+Service,Neutral,44,3.000000
+Service,Positive,398,4.804020
+Wrong / missing item,Negative,693,1.219336
+Wrong / missing item,Neutral,169,3.000000
+Wrong / missing item,Positive,200,4.450000
