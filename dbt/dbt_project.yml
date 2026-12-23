@@ -1,0 +1,11 @@
+name: retention_intelligence
+version: '1.0.0'
+config-version: 2
+profile: retention_intelligence
+model-paths: ["models"]
+models:
+  retention_intelligence:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
