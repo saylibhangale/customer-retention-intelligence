@@ -1,0 +1,18 @@
+retention_intelligence:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('RETENTION_DB', '../data/retention.duckdb') }}"
+      schema: analytics
+      threads: 4
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', '') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD', '') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'SYSADMIN') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'RETENTION_INTELLIGENCE') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'RETENTION_WH') }}"
+      schema: ANALYTICS
+      threads: 4
