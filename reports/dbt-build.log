@@ -1,0 +1,45 @@
+[0m17:41:48  Running with dbt=1.12.8
+[0m17:41:48  Registered adapter: duckdb=1.12.0
+[0m17:41:48  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m17:41:50  Found 8 models, 8 data tests, 9 sources, 530 macros
+[0m17:41:50  
+[0m17:41:50  Concurrency: 4 threads (target='local')
+[0m17:41:50  
+[0m17:41:51  1 of 16 START sql view model analytics.stg_customers ........................... [RUN]
+[0m17:41:51  2 of 16 START sql view model analytics.stg_item_totals ......................... [RUN]
+[0m17:41:51  3 of 16 START sql view model analytics.stg_latest_review ....................... [RUN]
+[0m17:41:51  4 of 16 START sql view model analytics.stg_orders .............................. [RUN]
+[0m17:41:51  3 of 16 OK created sql view model analytics.stg_latest_review .................. [[32mOK[0m in 0.34s]
+[0m17:41:51  2 of 16 OK created sql view model analytics.stg_item_totals .................... [[32mOK[0m in 0.34s]
+[0m17:41:51  5 of 16 START sql view model analytics.stg_payment_totals ...................... [RUN]
+[0m17:41:51  4 of 16 OK created sql view model analytics.stg_orders ......................... [[32mOK[0m in 0.18s]
+[0m17:41:51  1 of 16 OK created sql view model analytics.stg_customers ...................... [[32mOK[0m in 0.36s]
+[0m17:41:51  5 of 16 OK created sql view model analytics.stg_payment_totals ................. [[32mOK[0m in 0.05s]
+[0m17:41:51  6 of 16 START sql table model analytics.fct_orders ............................. [RUN]
+[0m17:41:51  6 of 16 OK created sql table model analytics.fct_orders ........................ [[32mOK 96470[0m in 0.45s]
+[0m17:41:51  7 of 16 START test accepted_values_fct_orders_late__False__0__1 ................ [RUN]
+[0m17:41:51  8 of 16 START test not_null_fct_orders_customer_unique_id ...................... [RUN]
+[0m17:41:51  9 of 16 START test not_null_fct_orders_item_sales .............................. [RUN]
+[0m17:41:51  10 of 16 START test not_null_fct_orders_order_id ............................... [RUN]
+[0m17:41:52  9 of 16 PASS not_null_fct_orders_item_sales .................................... [[32mPASS[0m in 0.09s]
+[0m17:41:52  8 of 16 PASS not_null_fct_orders_customer_unique_id ............................ [[32mPASS[0m in 0.11s]
+[0m17:41:52  7 of 16 PASS accepted_values_fct_orders_late__False__0__1 ...................... [[32mPASS[0m in 0.11s]
+[0m17:41:52  11 of 16 START test unique_fct_orders_order_id ................................. [RUN]
+[0m17:41:52  10 of 16 PASS not_null_fct_orders_order_id ..................................... [[32mPASS[0m in 0.09s]
+[0m17:41:52  11 of 16 PASS unique_fct_orders_order_id ....................................... [[32mPASS[0m in 0.04s]
+[0m17:41:52  12 of 16 START sql table model analytics.dim_customer .......................... [RUN]
+[0m17:41:52  12 of 16 OK created sql table model analytics.dim_customer ..................... [[32mOK 93350[0m in 0.38s]
+[0m17:41:52  13 of 16 START test not_null_dim_customer_customer_unique_id ................... [RUN]
+[0m17:41:52  14 of 16 START test unique_dim_customer_customer_unique_id ..................... [RUN]
+[0m17:41:52  13 of 16 PASS not_null_dim_customer_customer_unique_id ......................... [[32mPASS[0m in 0.03s]
+[0m17:41:52  14 of 16 PASS unique_dim_customer_customer_unique_id ........................... [[32mPASS[0m in 0.05s]
+[0m17:41:52  15 of 16 START sql table model analytics.mart_monthly_retention ................ [RUN]
+[0m17:41:52  15 of 16 OK created sql table model analytics.mart_monthly_retention ........... [[32mOK 219[0m in 0.09s]
+[0m17:41:52  16 of 16 START test not_null_mart_monthly_retention_cohort_month ............... [RUN]
+[0m17:41:52  16 of 16 PASS not_null_mart_monthly_retention_cohort_month ..................... [[32mPASS[0m in 0.02s]
+[0m17:41:52  
+[0m17:41:52  Finished running 3 table models, 8 data tests, 5 view models in 0 hours 0 minutes and 1.78 seconds (1.78s).
+[0m17:41:52  
+[0m17:41:52  [32mCompleted successfully[0m
+[0m17:41:52  
+[0m17:41:52  Done. PASS=16 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=16
