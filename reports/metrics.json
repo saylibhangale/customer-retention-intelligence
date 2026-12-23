@@ -1,0 +1,38 @@
+{
+  "source": "Olist public anonymized commercial data; historical 2016\u20132018, currency BRL",
+  "raw_orders": 99441,
+  "raw_customers": 96096,
+  "analysis_delivered_orders": 96470,
+  "analysis_customers": 93350,
+  "item_sales_brl": 13220248.93,
+  "repeat_customer_rate": 0.030005356186395285,
+  "late_delivery_rate": 0.06773090079817559,
+  "reviewed_orders": 95824,
+  "negative_rating_rate": 0.128068124895642,
+  "first_order_90d_eligible_customers": 75701,
+  "first_order_90d_repeat_rate": 0.02006578512833384,
+  "risk_snapshot_customers": 36209,
+  "expected_90d_revenue_one_basket_proxy_brl": 41832.01394238969,
+  "maximum_one_basket_opportunity_proxy_brl": 4814629.907041738,
+  "experiment_simulated_lift_pp": 0.74,
+  "experiment_simulated_p_value": 0.026174945779906127,
+  "experiment_simulated_ci_pp": [
+    0.08788752842473568,
+    1.3921124715752644
+  ],
+  "model": {
+    "train_rows": 107218,
+    "validation_rows": 30686,
+    "test_rows": 36209,
+    "test_actual_repeat_rate": 0.006490099146621006,
+    "roc_auc": 0.5966744894953684,
+    "pr_auc": 0.02525422288133128,
+    "baseline_pr_auc": 0.006490099146621006,
+    "brier": 0.006467841924671795,
+    "baseline_brier": 0.006454563224371609,
+    "precision_at_validation_threshold": 0.014600629831090752,
+    "recall_at_validation_threshold": 0.2170212765957447,
+    "threshold": 0.011075313916838962,
+    "test_predicted_positive": 3493
+  }
+}
