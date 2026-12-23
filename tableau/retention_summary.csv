@@ -1,0 +1,210 @@
+Panel,Category,Series,Value
+Monthly item sales (BRL),2016-09,All,134.97
+Monthly item sales (BRL),2016-10,All,40325.11
+Monthly item sales (BRL),2016-12,All,10.9
+Monthly item sales (BRL),2017-01,All,111798.36
+Monthly item sales (BRL),2017-02,All,234223.4
+Monthly item sales (BRL),2017-03,All,359198.85
+Monthly item sales (BRL),2017-04,All,340669.68
+Monthly item sales (BRL),2017-05,All,489159.25
+Monthly item sales (BRL),2017-06,All,421923.37
+Monthly item sales (BRL),2017-07,All,481604.52
+Monthly item sales (BRL),2017-08,All,554699.7
+Monthly item sales (BRL),2017-09,All,607399.67
+Monthly item sales (BRL),2017-10,All,648247.65
+Monthly item sales (BRL),2017-11,All,987648.07
+Monthly item sales (BRL),2017-12,All,726033.1900000001
+Monthly item sales (BRL),2018-01,All,924645.0
+Monthly item sales (BRL),2018-02,All,826437.13
+Monthly item sales (BRL),2018-03,All,953356.25
+Monthly item sales (BRL),2018-04,All,973534.09
+Monthly item sales (BRL),2018-05,All,977544.6900000001
+Monthly item sales (BRL),2018-06,All,855591.97
+Monthly item sales (BRL),2018-07,All,867486.47
+Monthly item sales (BRL),2018-08,All,838576.64
+Monthly purchasing customers,2016-09,All,1.0
+Monthly purchasing customers,2016-10,All,262.0
+Monthly purchasing customers,2016-12,All,1.0
+Monthly purchasing customers,2017-01,All,718.0
+Monthly purchasing customers,2017-02,All,1630.0
+Monthly purchasing customers,2017-03,All,2508.0
+Monthly purchasing customers,2017-04,All,2274.0
+Monthly purchasing customers,2017-05,All,3478.0
+Monthly purchasing customers,2017-06,All,3076.0
+Monthly purchasing customers,2017-07,All,3802.0
+Monthly purchasing customers,2017-08,All,4114.0
+Monthly purchasing customers,2017-09,All,4083.0
+Monthly purchasing customers,2017-10,All,4417.0
+Monthly purchasing customers,2017-11,All,7182.0
+Monthly purchasing customers,2017-12,All,5450.0
+Monthly purchasing customers,2018-01,All,6974.0
+Monthly purchasing customers,2018-02,All,6400.0
+Monthly purchasing customers,2018-03,All,6914.0
+Monthly purchasing customers,2018-04,All,6744.0
+Monthly purchasing customers,2018-05,All,6693.0
+Monthly purchasing customers,2018-06,All,6058.0
+Monthly purchasing customers,2018-07,All,6097.0
+Monthly purchasing customers,2018-08,All,6310.0
+90-day repeat by first delivery (%),Late,All,1.7731741573033708
+90-day repeat by first delivery (%),On time,All,2.0255696021712737
+Customer lifecycle segments,Inactive,All,14934.0
+Customer lifecycle segments,Recent one-time,All,12820.0
+Customer lifecycle segments,New,All,4231.0
+Customer lifecycle segments,High-value inactive,All,3670.0
+Customer lifecycle segments,Recent repeat,All,554.0
+Observed historical value by segment (BRL),Inactive,All,1146630.75
+Observed historical value by segment (BRL),Recent one-time,All,1794455.78
+Observed historical value by segment (BRL),New,All,582107.86
+Observed historical value by segment (BRL),High-value inactive,All,1351664.88
+Observed historical value by segment (BRL),Recent repeat,All,144180.58
+Cohort monthly activity (%),2017-01,M0,100.0
+Cohort monthly activity (%),2017-01,M1,0.27894
+Cohort monthly activity (%),2017-01,M2,0.27894
+Cohort monthly activity (%),2017-01,M3,0.13947
+Cohort monthly activity (%),2017-01,M4,0.41841
+Cohort monthly activity (%),2017-01,M5,0.13947
+Cohort monthly activity (%),2017-01,M6,0.41841
+Cohort monthly activity (%),2017-02,M0,100.0
+Cohort monthly activity (%),2017-02,M1,0.184275
+Cohort monthly activity (%),2017-02,M2,0.307125
+Cohort monthly activity (%),2017-02,M3,0.12285
+Cohort monthly activity (%),2017-02,M4,0.429975
+Cohort monthly activity (%),2017-02,M5,0.12285
+Cohort monthly activity (%),2017-02,M6,0.2457
+Cohort monthly activity (%),2017-03,M0,100.0
+Cohort monthly activity (%),2017-03,M1,0.439473
+Cohort monthly activity (%),2017-03,M2,0.359569
+Cohort monthly activity (%),2017-03,M3,0.399521
+Cohort monthly activity (%),2017-03,M4,0.359569
+Cohort monthly activity (%),2017-03,M5,0.159808
+Cohort monthly activity (%),2017-03,M6,0.159808
+Cohort monthly activity (%),2017-04,M0,100.0
+Cohort monthly activity (%),2017-04,M1,0.620567
+Cohort monthly activity (%),2017-04,M2,0.221631
+Cohort monthly activity (%),2017-04,M3,0.177305
+Cohort monthly activity (%),2017-04,M4,0.265957
+Cohort monthly activity (%),2017-04,M5,0.265957
+Cohort monthly activity (%),2017-04,M6,0.35461
+Cohort monthly activity (%),2017-05,M0,100.0
+Cohort monthly activity (%),2017-05,M1,0.463768
+Cohort monthly activity (%),2017-05,M2,0.463768
+Cohort monthly activity (%),2017-05,M3,0.289855
+Cohort monthly activity (%),2017-05,M4,0.289855
+Cohort monthly activity (%),2017-05,M5,0.318841
+Cohort monthly activity (%),2017-05,M6,0.405797
+Cohort monthly activity (%),2017-06,M0,100.0
+Cohort monthly activity (%),2017-06,M1,0.493908
+Cohort monthly activity (%),2017-06,M2,0.395127
+Cohort monthly activity (%),2017-06,M3,0.428054
+Cohort monthly activity (%),2017-06,M4,0.296345
+Cohort monthly activity (%),2017-06,M5,0.395127
+Cohort monthly activity (%),2017-06,M6,0.3622
+Cohort monthly activity (%),2017-07,M0,100.0
+Cohort monthly activity (%),2017-07,M1,0.533049
+Cohort monthly activity (%),2017-07,M2,0.346482
+Cohort monthly activity (%),2017-07,M3,0.239872
+Cohort monthly activity (%),2017-07,M4,0.293177
+Cohort monthly activity (%),2017-07,M5,0.21322
+Cohort monthly activity (%),2017-07,M6,0.319829
+Cohort monthly activity (%),2017-08,M0,100.0
+Cohort monthly activity (%),2017-08,M1,0.690165
+Cohort monthly activity (%),2017-08,M2,0.345083
+Cohort monthly activity (%),2017-08,M3,0.271136
+Cohort monthly activity (%),2017-08,M4,0.345083
+Cohort monthly activity (%),2017-08,M5,0.517624
+Cohort monthly activity (%),2017-08,M6,0.295785
+Cohort monthly activity (%),2017-09,M0,100.0
+Cohort monthly activity (%),2017-09,M1,0.699301
+Cohort monthly activity (%),2017-09,M2,0.549451
+Cohort monthly activity (%),2017-09,M3,0.274725
+Cohort monthly activity (%),2017-09,M4,0.44955
+Cohort monthly activity (%),2017-09,M5,0.224775
+Cohort monthly activity (%),2017-09,M6,0.224775
+Cohort monthly activity (%),2017-10,M0,100.0
+Cohort monthly activity (%),2017-10,M1,0.716266
+Cohort monthly activity (%),2017-10,M2,0.254159
+Cohort monthly activity (%),2017-10,M3,0.092421
+Cohort monthly activity (%),2017-10,M4,0.231054
+Cohort monthly activity (%),2017-10,M5,0.207948
+Cohort monthly activity (%),2017-10,M6,0.207948
+Cohort monthly activity (%),2017-11,M0,100.0
+Cohort monthly activity (%),2017-11,M1,0.566653
+Cohort monthly activity (%),2017-11,M2,0.368324
+Cohort monthly activity (%),2017-11,M3,0.169996
+Cohort monthly activity (%),2017-11,M4,0.169996
+Cohort monthly activity (%),2017-11,M5,0.184162
+Cohort monthly activity (%),2017-11,M6,0.113331
+Cohort monthly activity (%),2017-12,M0,100.0
+Cohort monthly activity (%),2017-12,M1,0.20607
+Cohort monthly activity (%),2017-12,M2,0.281004
+Cohort monthly activity (%),2017-12,M3,0.337205
+Cohort monthly activity (%),2017-12,M4,0.262271
+Cohort monthly activity (%),2017-12,M5,0.20607
+Cohort monthly activity (%),2017-12,M6,0.168602
+Cohort monthly activity (%),2018-01,M0,100.0
+Cohort monthly activity (%),2018-01,M1,0.336159
+Cohort monthly activity (%),2018-01,M2,0.36539
+Cohort monthly activity (%),2018-01,M3,0.292312
+Cohort monthly activity (%),2018-01,M4,0.292312
+Cohort monthly activity (%),2018-01,M5,0.160772
+Cohort monthly activity (%),2018-01,M6,0.175387
+Cohort monthly activity (%),2018-02,M0,100.0
+Cohort monthly activity (%),2018-02,M1,0.349873
+Cohort monthly activity (%),2018-02,M2,0.397583
+Cohort monthly activity (%),2018-02,M3,0.302163
+Cohort monthly activity (%),2018-02,M4,0.254453
+Cohort monthly activity (%),2018-02,M5,0.222646
+Cohort monthly activity (%),2018-02,M6,0.206743
+Review ratings distribution,1.0,All,9351.0
+Review ratings distribution,2.0,All,2921.0
+Review ratings distribution,3.0,All,7916.0
+Review ratings distribution,4.0,All,18888.0
+Review ratings distribution,5.0,All,56748.0
+Negative-rated review text topics,Delivery,All,4999.0
+Negative-rated review text topics,Other text,All,2508.0
+Negative-rated review text topics,Product quality,All,713.0
+Negative-rated review text topics,Wrong / missing item,All,693.0
+Negative-rated review text topics,Service,All,232.0
+Negative-rated review text topics,Price / value,All,89.0
+90-day repeat by first rating (%),Negative,All,1.9423190111830488
+90-day repeat by first rating (%),Neutral,All,1.8850432632880099
+90-day repeat by first rating (%),No rating,All,1.8726591760299625
+90-day repeat by first rating (%),Positive,All,2.032443889848037
+Repeat likelihood by model decile (%),01,All,0.4419
+Repeat likelihood by model decile (%),02,All,0.5246999999999999
+Repeat likelihood by model decile (%),03,All,0.5523
+Repeat likelihood by model decile (%),04,All,0.2762
+Repeat likelihood by model decile (%),05,All,0.6628000000000001
+Repeat likelihood by model decile (%),06,All,0.46959999999999996
+Repeat likelihood by model decile (%),07,All,0.8009000000000001
+Repeat likelihood by model decile (%),08,All,0.6076
+Repeat likelihood by model decile (%),09,All,0.7457
+Repeat likelihood by model decile (%),10,All,1.4085
+Relative inactivity risk groups,Elevated relative,All,10862.0
+Relative inactivity risk groups,Highest relative,All,7242.0
+Relative inactivity risk groups,Lower relative,All,18105.0
+One-basket opportunity proxy (BRL),Elevated relative,All,1479915.854977
+One-basket opportunity proxy (BRL),Highest relative,All,1363199.139711
+One-basket opportunity proxy (BRL),Lower relative,All,1971514.912366
+Simulated repeat rate by treatment (%),Control,All,2.48
+Simulated repeat rate by treatment (%),Offer,All,3.2199999999999998
+Scenario net contribution (BRL),0.5 pp,R$ 0.5,-3460.0
+Scenario net contribution (BRL),0.5 pp,R$ 1,-8460.0
+Scenario net contribution (BRL),0.5 pp,R$ 2,-18460.0
+Scenario net contribution (BRL),0.5 pp,R$ 5,-48460.0
+Scenario net contribution (BRL),1 pp,R$ 0.5,-1920.0
+Scenario net contribution (BRL),1 pp,R$ 1,-6920.0
+Scenario net contribution (BRL),1 pp,R$ 2,-16920.0
+Scenario net contribution (BRL),1 pp,R$ 5,-46920.0
+Scenario net contribution (BRL),2 pp,R$ 0.5,1160.0
+Scenario net contribution (BRL),2 pp,R$ 1,-3840.0
+Scenario net contribution (BRL),2 pp,R$ 2,-13840.0
+Scenario net contribution (BRL),2 pp,R$ 5,-43840.0
+Scenario net contribution (BRL),3 pp,R$ 0.5,4240.0
+Scenario net contribution (BRL),3 pp,R$ 1,-760.0
+Scenario net contribution (BRL),3 pp,R$ 2,-10760.0
+Scenario net contribution (BRL),3 pp,R$ 5,-40760.0
+Scenario net contribution (BRL),5 pp,R$ 0.5,10400.0
+Scenario net contribution (BRL),5 pp,R$ 1,5400.0
+Scenario net contribution (BRL),5 pp,R$ 2,-4600.0
+Scenario net contribution (BRL),5 pp,R$ 5,-34600.0
