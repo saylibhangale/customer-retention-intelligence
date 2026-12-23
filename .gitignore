@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/
+data/processed/orders.csv
+data/processed/customer_snapshot.csv
+data/*.duckdb
+reports/*.pkl
+dbt/target/
+dbt/logs/
+dbt/profiles/.user.yml
+.env
+tableau/*.hyper
