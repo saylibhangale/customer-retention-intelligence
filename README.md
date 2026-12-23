@@ -83,7 +83,7 @@ If Kaggle download is blocked, manually download the nine official CSVs into `da
 - [Validation evidence](reports/VALIDATION.md)
 - [Optional Snowflake deployment](docs/DEPLOY.md) — not executed
 
-The archived local build recorded 12 passing pytest checks, eight dbt tests and eight dbt models. The published Tableau dashboard was opened and navigation links tested. Snowflake deployment and GitHub-hosted CI are separate and are not claimed as completed.
+The archived local build recorded 12 passing pytest checks, eight dbt tests and eight dbt models. The first [GitHub Actions reproducibility run](https://github.com/saylibhangale/customer-retention-intelligence/actions/runs/51215239522) also completed successfully, including source ingestion, analytics, dbt build, Tableau draft generation and 12 passing pytest tests. The published Tableau dashboard was opened and its navigation links tested. Snowflake deployment remains unexecuted.
 
 ## Source and attribution
 
